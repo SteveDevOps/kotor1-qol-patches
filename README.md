@@ -8,7 +8,7 @@ The same list is for a desktop and a Steam Deck. Use the English game. K1CP and 
 
 This repository contains the installer scripts only: `install-qol.sh` and `uninstall-qol.sh`. No mods, no HoloPatcher build, and no game files are included.
 
-You download [HoloPatcher](https://deadlystream.com/files/file/2243-holopatcher/) and every mod yourself from [Deadly Stream](https://deadlystream.com/). Deadly Stream requires a free account. This project does not redistribute those files.
+You download [HoloPatcher](https://deadlystream.com/files/file/2243-holopatcher/) and every mod yourself from [Deadly Stream](https://deadlystream.com/). Deadly Stream requires a free account. This project does not redistribute those files. Don't worry though, the script creates helper files on what to download where.
 
 This project is not formally associated with [KMRP](https://deadlystream.com/files/file/3096-kmrp-kotor-modern-restoration-patch/) or with the authors of the mods it installs. KMRP, K1CP, HoloPatcher, and the other mods linked below are separate projects with their own authors and licenses.
 
