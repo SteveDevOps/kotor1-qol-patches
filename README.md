@@ -19,8 +19,8 @@ This project is not formally associated with [KMRP](https://deadlystream.com/fil
 
 The script does not download HoloPatcher or those mods. If `mods/k1cp-hotfix` is empty, it does download two files from the [K1CP repository](https://github.com/KOTORCommunityPatches/K1_Community_Patch): `plc_starmap.mdl` and `plc_starmap.mdx`. The copies inside the Deadly Stream K1CP archive crash under Proton when you leave an area that has a star map. That download needs `curl` and a network connection. A zip in `mods/k1cp-hotfix` is used instead when it contains those two files.
 
-KMRP is separate. Get [KMRP 1.6](https://deadlystream.com/files/file/3096-kmrp-kotor-modern-restoration-patch/) and keep that installer. This repo does not include it.
-You might also want to use [Gear Lever](https://github.com/mijorus/gearlever) for the KMRP appImage and others you may also be managing on your system. Gear Lever gives you a nice util for consolidating and updating all of your stanalone appImages. I highly recommend.
+KMRP is separate. Get [KMRP](https://deadlystream.com/files/file/3096-kmrp-kotor-modern-restoration-patch/) and keep that installer. This repo does not include it.
+You might also want to use [Gear Lever](https://github.com/mijorus/gearlever) for the KMRP appImage and others you may also be managing on your system. Gear Lever gives you a nice util for consolidating and updating all of your standalone appImages in one place. I highly recommend.
 
 ## Install on a vanilla game, then KMRP
 
